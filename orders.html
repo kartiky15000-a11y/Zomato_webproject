@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Orders | Zomato Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="orders">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">zomato clone</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="orders.html">Orders</a>
+        <a href="cart.html" class="cart-link" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card-row">
+      <h1 class="section-title">Your orders</h1>
+      <button type="button" class="btn btn-outline" id="clear-history" hidden>Clear history</button>
+    </div>
+
+    <output class="message success" id="order-message" hidden></output>
+
+    <div class="empty-state" id="orders-empty" hidden>
+      <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+      <h2>No orders yet</h2>
+      <p class="muted">Your placed orders will show up here.</p>
+      <a href="index.html" class="btn">Order food</a>
+    </div>
+
+    <div id="orders-list"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>College web project. Not affiliated with Zomato.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

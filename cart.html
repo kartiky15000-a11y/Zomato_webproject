@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart & Checkout | Zomato Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">zomato clone</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="orders.html">Orders</a>
+        <a href="cart.html" class="cart-link" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Your cart</h1>
+
+    <div class="empty-state" id="cart-empty" hidden>
+      <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+      <h2>Your cart is empty</h2>
+      <p class="muted">Add a few dishes to get started.</p>
+      <a href="index.html" class="btn">Browse restaurants</a>
+    </div>
+
+    <div class="cart-layout" id="cart-content" hidden>
+      <div>
+        <section class="panel">
+          <h2 id="cart-restaurant">Items</h2>
+          <div id="cart-items"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Delivery address</h2>
+          <form id="address-form">
+            <label class="form-group">Full name
+              <input type="text" name="name" required minlength="2" autocomplete="name">
+            </label>
+            <label class="form-group">Mobile number
+              <input type="tel" name="phone" required pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a 10-digit Indian mobile number" autocomplete="tel">
+            </label>
+            <label class="form-group">Address
+              <textarea name="address" rows="3" required minlength="10" autocomplete="street-address"></textarea>
+            </label>
+            <label class="form-group">Pincode
+              <input type="text" name="pincode" required pattern="[1-9][0-9]{5}" maxlength="6" inputmode="numeric" title="Enter a 6-digit pincode" autocomplete="postal-code">
+            </label>
+            <p class="form-group muted">Payment method: Cash on delivery</p>
+            <button type="submit" class="btn btn-block">Place order</button>
+          </form>
+        </section>
+      </div>
+
+      <aside>
+        <section class="panel">
+          <h2>Coupon</h2>
+          <div class="coupon">
+            <input type="text" id="coupon-input" placeholder="Try ZOMATO50" aria-label="Coupon code">
+            <button type="button" class="btn btn-outline" id="apply-coupon">Apply</button>
+          </div>
+          <output class="message" id="coupon-message"></output>
+        </section>
+
+        <section class="panel">
+          <h2>Bill details</h2>
+          <div id="bill-summary"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>College web project. Not affiliated with Zomato.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

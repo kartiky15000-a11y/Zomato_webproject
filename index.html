@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zomato Clone | Order Food Online</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">zomato clone</a>
+
+      <label class="location">
+        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+        <select id="location-select" aria-label="Select city"></select>
+      </label>
+
+      <label class="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="search-input" placeholder="Search food, then press Enter" aria-label="Search">
+      </label>
+
+      <nav class="nav-links">
+        <a href="orders.html">Orders</a>
+        <a href="cart.html" class="cart-link" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Hungry? Order in.</h1>
+        <p>Find biryani, pizza, thali and more from restaurants in your city.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <section>
+        <h2 class="section-title">What are you craving?</h2>
+        <div class="cuisines" id="cuisine-list"></div>
+      </section>
+
+      <div class="filters">
+        <button type="button" class="filter-btn" data-filter="rating" aria-pressed="false">
+          <i class="fa-solid fa-star" aria-hidden="true"></i> Rating 4.0+
+        </button>
+        <button type="button" class="filter-btn" data-filter="veg" aria-pressed="false">
+          <i class="fa-solid fa-leaf" aria-hidden="true"></i> Pure Veg
+        </button>
+        <button type="button" class="filter-btn" data-filter="fast" aria-pressed="false">
+          <i class="fa-solid fa-bolt" aria-hidden="true"></i> Fast Delivery
+        </button>
+      </div>
+
+      <section>
+        <h2 class="section-title" id="results-title">Restaurants</h2>
+        <div class="restaurant-grid" id="restaurant-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>College web project. Not affiliated with Zomato.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
