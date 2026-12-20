@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help & Contact | Zomato Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/legal.css">
+  <link rel="stylesheet" href="../css/footer.css">
+</head>
+<body data-page="help">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="main.html" class="logo">zomato clone</a>
+      <nav class="nav-links">
+        <a href="main.html">Home</a>
+        <a href="orders.html">Orders</a>
+        <a href="cart.html" class="cart-link" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="legal-hero">
+      <h1>Help &amp; Contact</h1>
+      <p class="muted">Find quick answers or send us a message.</p>
+      <p class="demo-note"><strong>Demo content.</strong> This is a college web project and is not affiliated with Zomato. The text below is sample content written for the project, not Zomato's real policy.</p>
+    </div>
+
+    <div class="help-cards">
+      <div class="help-card">
+        <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+        <h3>Order issues</h3>
+        <p>Late, wrong or missing items? <a href="#contact">Tell us</a> within 24 hours.</p>
+      </div>
+      <div class="help-card">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        <h3>Email</h3>
+        <p><a href="mailto:support@zomatoclone.example">support@zomatoclone.example</a><br>We reply within 24 hours.</p>
+      </div>
+      <div class="help-card">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+        <h3>Phone</h3>
+        <p><a href="tel:+911800000000">1800 000 0000</a> (toll free, sample number)<br>Daily, 9 AM to 11 PM.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <div class="topic-filters">
+          <button type="button" class="filter-btn active" data-topic="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-topic="orders" aria-pressed="false">Orders</button>
+          <button type="button" class="filter-btn" data-topic="payments" aria-pressed="false">Payments</button>
+          <button type="button" class="filter-btn" data-topic="account" aria-pressed="false">Account</button>
+          <button type="button" class="filter-btn" data-topic="food" aria-pressed="false">Food issues</button>
+      </div>
+      <div>
+          <details class="faq" data-topic="orders">
+            <summary>Where can I see my order?</summary>
+            <p>Open <a href="orders.html">Orders</a> from the top menu. Each order shows its items, total and current status (Preparing, On the way or Delivered).</p>
+          </details>
+          <details class="faq" data-topic="orders">
+            <summary>Can I cancel or change my order?</summary>
+            <p>You can cancel before the restaurant starts preparing it. Once preparation starts the order cannot be changed. See the <a href="terms.html#cancel">cancellation rules</a>.</p>
+          </details>
+          <details class="faq" data-topic="orders">
+            <summary>My order is late. What should I do?</summary>
+            <p>Delivery times are estimates. If your order is more than 20 minutes past the estimate, send us a message below with your order number.</p>
+          </details>
+          <details class="faq" data-topic="payments">
+            <summary>What payment methods can I use?</summary>
+            <p>This demo project does not take real payments. In a live version you would see UPI, cards, net banking and cash on delivery at checkout.</p>
+          </details>
+          <details class="faq" data-topic="payments">
+            <summary>How do refunds work?</summary>
+            <p>Approved refunds go back to the original payment method. Refund timing depends on the method, usually 3 to 7 working days.</p>
+          </details>
+          <details class="faq" data-topic="payments">
+            <summary>Why was I charged delivery and platform fees?</summary>
+            <p>Charges are shown in your cart before you place an order. They depend on the restaurant's distance and the time of day.</p>
+          </details>
+          <details class="faq" data-topic="account">
+            <summary>How do I create an account?</summary>
+            <p>Choose Log in at the top of the page, then pick the sign up link. You need your name, email and a password.</p>
+          </details>
+          <details class="faq" data-topic="account">
+            <summary>I forgot my password.</summary>
+            <p>Send us a message with the topic Account and your email address and we will help you reset it.</p>
+          </details>
+          <details class="faq" data-topic="account">
+            <summary>How do I delete my account?</summary>
+            <p>Contact us with the topic Account and ask for deletion. See the <a href="privacy.html#rights">Privacy Policy</a> for your rights.</p>
+          </details>
+          <details class="faq" data-topic="food">
+            <summary>I received wrong or missing items.</summary>
+            <p>Report it within 24 hours with your order number and a short description. We will refund or credit the affected items.</p>
+          </details>
+          <details class="faq" data-topic="food">
+            <summary>I have a food allergy. Can you help?</summary>
+            <p>Please contact the restaurant before ordering, since allergen information comes from the restaurant. Pure Veg is available as a filter on the home page.</p>
+          </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact us</h2>
+      <div class="contact-grid">
+        <form class="panel contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="c-name">Your name</label>
+            <input type="text" id="c-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="c-email">Email</label>
+            <input type="email" id="c-email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic">
+              <option>Order issue</option>
+              <option>Payment or refund</option>
+              <option>Account</option>
+              <option>Food quality</option>
+              <option>Feedback</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="c-order">Order number (optional)</label>
+            <input type="text" id="c-order" name="order">
+          </div>
+          <div class="form-group">
+            <label for="c-details">How can we help?</label>
+            <textarea id="c-details" name="details" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-block">Send message</button>
+          <output class="message" id="contact-message" hidden></output>
+        </form>
+
+        <aside class="panel">
+          <h2>Support hours</h2>
+          <ul class="hours-list">
+            <li><span>Mon to Fri</span><span>9 AM to 11 PM</span></li>
+            <li><span>Saturday</span><span>9 AM to 11 PM</span></li>
+            <li><span>Sunday</span><span>10 AM to 10 PM</span></li>
+          </ul>
+          <p class="muted" style="margin-top:14px;font-size:0.92rem;">See also our <a href="terms.html" class="link">Terms of Service</a> and <a href="privacy.html" class="link">Privacy Policy</a>.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/help.js"></script>
+</body>
+</html>
