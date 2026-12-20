@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Restaurant Menu | Zomato Clone</title>
+  <title>Your Orders | Zomato Clone</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/orders.css">
 </head>
-<body data-page="restaurant">
+<body data-page="orders">
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo">zomato clone</a>
+      <a href="main.html" class="logo">zomato clone</a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
+        <a href="main.html">Home</a>
         <a href="orders.html">Orders</a>
         <a href="cart.html" class="cart-link" aria-label="Cart">
           <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
@@ -24,23 +25,28 @@
   </header>
 
   <main class="container">
-    <section id="restaurant-details"></section>
+    <div class="card-row">
+      <h1 class="section-title">Your orders</h1>
+      <button type="button" class="btn btn-outline" id="clear-history" hidden>Clear history</button>
+    </div>
 
-    <section id="menu-section">
-      <h2 class="section-title">Menu</h2>
-      <div id="menu-list"></div>
-    </section>
+    <output class="message success" id="order-message" hidden></output>
 
-    <p class="section-title" id="view-cart-bar" hidden>
-      <a href="cart.html" class="btn btn-block">View cart</a>
-    </p>
+    <div class="empty-state" id="orders-empty" hidden>
+      <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+      <h2>No orders yet</h2>
+      <p class="muted">Your placed orders will show up here.</p>
+      <a href="main.html" class="btn">Order food</a>
+    </div>
+
+    <div id="orders-list"></div>
   </main>
 
   <footer class="site-footer">
     <p>College web project. Not affiliated with Zomato.</p>
   </footer>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
 </body>
 </html>

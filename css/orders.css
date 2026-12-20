@@ -1,0 +1,7 @@
+/* orders.css: orders.html only (order cards and status badges) */
+.order-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; }
+.order-card ul { list-style: none; margin: 12px 0; }
+.status { border-radius: 999px; padding: 4px 14px; font-size: 0.85rem; font-weight: 600; }
+.status.preparing { background: #fff1d6; color: #8a5a00; }
+.status.on-the-way { background: #e2eeff; color: #1b55a6; }
+.status.delivered { background: #e0f4e6; color: var(--green); }
