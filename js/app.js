@@ -218,7 +218,7 @@ function initRestaurant() {
     $("#restaurant-details").innerHTML = `
       <div class="empty-state">
         <h2>Restaurant not found</h2>
-        <a href="index.html" class="btn">Back to home</a>
+        <a href="main.html" class="btn">Back to home</a>
       </div>`;
     return;
   }
@@ -465,7 +465,7 @@ async function hashPassword(email, password) {
 }
 
 function startSession(email) {
-  if (save(KEYS.session, email)) location.href = "index.html";
+  if (save(KEYS.session, email)) location.href = "main.html";
 }
 
 function initSignup() {
@@ -526,7 +526,7 @@ function addBackButton() {
     '<button type="button" class="back-btn"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back</button>');
   $(".back-btn").addEventListener("click", () => {
     if (history.length > 1) history.back();
-    else location.href = "index.html";
+    else location.href = "main.html";
   });
 }
 
