@@ -1,0 +1,13 @@
+/* footer.css: the shared footer built by js/footer.js */
+.site-footer { background: #0b0b0c; color: #fff; padding: 56px 0 28px; margin-top: 24px; }
+.footer-logo { display: inline-block; font-size: 2rem; font-weight: 800; font-style: italic; color: #fff; }
+.footer-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 32px 0 40px; }
+.footer-columns h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 14px; }
+.footer-columns ul { list-style: none; display: grid; gap: 10px; }
+.footer-columns a { color: #a3a3ab; }
+.footer-columns a:hover { color: #fff; text-decoration: underline; }
+.footer-note { border-top: 1px solid #333338; padding-top: 18px; font-size: 0.8rem; color: #8b8b93; }
+
+@media (max-width: 600px) {
+  .footer-columns { grid-template-columns: 1fr; gap: 24px; }
+}
