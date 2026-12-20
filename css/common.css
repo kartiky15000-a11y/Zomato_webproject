@@ -83,7 +83,6 @@ input:not([type="search"]), textarea { border: 1px solid var(--border); border-r
 .empty-state i { font-size: 3rem; color: var(--primary-red); margin-bottom: 12px; }
 .empty-state .btn { margin-top: 16px; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--text); color: #fff; padding: 10px 20px; border-radius: 10px; z-index: 100; }
-.site-footer { background: var(--soft); text-align: center; padding: 24px 16px; color: var(--muted); }
 
 /* Responsive */
 @media (max-width: 600px) {
