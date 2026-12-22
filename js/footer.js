@@ -26,6 +26,10 @@ const FOOTER_COLUMNS = [
   }
 ];
 
+// Works from both the root folder (index.html) and the html folder
+const FOOTER_SCRIPT_URL = document.currentScript?.src;
+const MAIN_PAGE_URL = FOOTER_SCRIPT_URL ? new URL("../html/main.html", FOOTER_SCRIPT_URL).href : "main.html";
+
 function renderFooter() {
   document.querySelector(".site-footer")?.remove();
 
@@ -40,7 +44,7 @@ function renderFooter() {
   document.body.insertAdjacentHTML("beforeend", `
     <footer class="site-footer">
       <div class="container">
-        <a href="main.html" class="footer-logo">zomato clone</a>
+        <a href="${MAIN_PAGE_URL}" class="footer-logo">zomato clone</a>
         <div class="footer-columns">${columns}</div>
         <p class="footer-note">
           College web project. Not affiliated with Zomato. © ${new Date().getFullYear()} Zomato Clone.
