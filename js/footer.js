@@ -19,9 +19,9 @@ const FOOTER_COLUMNS = [
   {
     title: "Support",
     links: [
-      { label: "Help & Contact", href: "#" },
-      { label: "Privacy Policy", href: "#" },
-      { label: "Terms of Service", href: "#" }
+      { label: "Help & Contact", href: "help.html" },
+      { label: "Privacy Policy", href: "privacy.html" },
+      { label: "Terms of Service", href: "terms.html" }
     ]
   }
 ];
