@@ -30,6 +30,9 @@ const FOOTER_COLUMNS = [
 const FOOTER_SCRIPT_URL = document.currentScript?.src;
 const MAIN_PAGE_URL = FOOTER_SCRIPT_URL ? new URL("../html/main.html", FOOTER_SCRIPT_URL).href : "main.html";
 
+// Footer pages live in the html folder, so resolve their links from there
+const pageUrl = (href) => (href === "#" || !FOOTER_SCRIPT_URL ? href : new URL(href, MAIN_PAGE_URL).href);
+
 function renderFooter() {
   document.querySelector(".site-footer")?.remove();
 
@@ -37,7 +40,7 @@ function renderFooter() {
     <nav aria-label="${column.title}">
       <h3>${column.title}</h3>
       <ul>
-        ${column.links.map((link) => `<li><a href="${link.href}">${link.label}</a></li>`).join("")}
+        ${column.links.map((link) => `<li><a href="${pageUrl(link.href)}">${link.label}</a></li>`).join("")}
       </ul>
     </nav>`).join("");
 
