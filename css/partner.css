@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #333;
+    background: #fff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    color: #e23744;
+    font-size: 38px;
+    font-style: italic;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 30px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #e23744;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(#0008, #0008),
+    url("https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1500");
+
+    background-size: cover;
+    background-position: center;
+
+    height: 420px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.btn {
+    background: #e23744;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* BENEFITS AND STEPS */
+
+.benefits,
+.steps {
+    text-align: center;
+    padding: 75px 10%;
+}
+
+.steps {
+    background: #fff5f5;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000012;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #e23744;
+    margin-bottom: 18px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* REGISTRATION */
+
+.register {
+    padding: 80px 20px;
+    text-align: center;
+    background: #fafafa;
+}
+
+.register h2 {
+    font-size: 35px;
+    color: #e23744;
+    margin-bottom: 15px;
+}
+
+.register form {
+    max-width: 550px;
+    margin: 35px auto 0;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px #00000012;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #e23744;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    background: #e23744;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+form button:hover {
+    background: #c92335;
+}
+
+#message {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* DELIVERY */
+
+.delivery {
+    text-align: center;
+    padding: 70px 10%;
+    background: #fff5f5;
+}
+
+.delivery h2 {
+    margin-bottom: 20px;
+    color: #e23744;
+}
+
+.delivery p {
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+/* FAQ */
+
+.faq {
+    padding: 70px 10%;
+}
+
+.faq h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+details {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details p {
+    margin-top: 15px;
+    color: #666;
+}
+
+/* FOOTER */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    color: #e23744;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    display: inline-block;
+}
+
+footer a:hover {
+    color: #e23744;
+}
+
+footer p {
+    margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+}
