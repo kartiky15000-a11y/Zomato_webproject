@@ -47,10 +47,10 @@ function renderFooter() {
   document.body.insertAdjacentHTML("beforeend", `
     <footer class="site-footer">
       <div class="container">
-        <a href="${MAIN_PAGE_URL}" class="footer-logo">zomato clone</a>
+        <a href="${MAIN_PAGE_URL}" class="footer-logo">Lapeto</a>
         <div class="footer-columns">${columns}</div>
         <p class="footer-note">
-          College web project. Not affiliated with Zomato. © ${new Date().getFullYear()} Zomato Clone.
+          College web project. Not affiliated with Zomato. © ${new Date().getFullYear()} Lapeto.
         </p>
       </div>
     </footer>`);

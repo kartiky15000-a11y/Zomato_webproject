@@ -223,7 +223,7 @@ function initRestaurant() {
     return;
   }
 
-  document.title = `${restaurant.name} | Zomato Clone`;
+  document.title = `${restaurant.name} | Lapeto`;
   $("#restaurant-details").innerHTML = `
     <img class="restaurant-banner" src="${restaurant.image}" alt="${restaurant.name}">
     <div class="restaurant-info">

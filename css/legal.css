@@ -31,6 +31,9 @@
 .help-card a { color: var(--primary-red); font-weight: 600; }
 
 .topic-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.topic-filters .filter-btn { padding: 8px 18px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); font-weight: 500; transition: color 0.2s, background 0.2s, border-color 0.2s; }
+.topic-filters .filter-btn:hover { border-color: var(--primary-red); color: var(--primary-red); }
+.topic-filters .filter-btn.active { background: var(--primary-red); border-color: var(--primary-red); color: #fff; }
 .faq { border-bottom: 1px solid var(--border); }
 .faq summary { cursor: pointer; padding: 16px 4px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .faq summary::-webkit-details-marker { display: none; }
