@@ -1,0 +1,4 @@
+/* partner.css: only what common.css and legal.css don't already cover */
+.legal-hero .btn { margin-top: 14px; }
+.register { max-width: 640px; margin-top: 32px; scroll-margin-top: 90px; }
+.register form { margin-top: 16px; }

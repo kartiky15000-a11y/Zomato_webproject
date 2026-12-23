@@ -1,0 +1,9 @@
+/* about.css: only what common.css and legal.css don't already cover */
+.story { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center; margin-top: 32px; }
+.story img { width: 100%; height: 300px; border-radius: var(--radius); }
+.story .section-title { margin-top: 0; }
+.story p { margin-bottom: 10px; }
+
+@media (max-width: 900px) {
+  .story { grid-template-columns: 1fr; }
+}

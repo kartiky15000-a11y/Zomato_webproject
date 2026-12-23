@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner With Us | Zomato Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/legal.css">
+  <link rel="stylesheet" href="../css/partner.css">
+  <link rel="stylesheet" href="../css/footer.css">
+</head>
+<body data-page="partner">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="main.html" class="logo">zomato clone</a>
+      <nav class="nav-links">
+        <a href="main.html">Home</a>
+        <a href="orders.html">Orders</a>
+        <a href="cart.html" class="cart-link" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="legal-hero">
+      <h1>Partner With Us</h1>
+      <p class="muted">Grow your business. Join our restaurant partner network and reach more customers.</p>
+      <a href="#register" class="btn">Register your restaurant</a>
+    </div>
+    <section>
+      <h2 class="section-title">Why partner with us?</h2>
+      <div class="help-cards">
+        <div class="help-card">
+          <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+          <h3>Business growth</h3>
+          <p class="muted">Reach more potential customers.</p>
+        </div>
+        <div class="help-card">
+          <i class="fa-solid fa-earth-asia" aria-hidden="true"></i>
+          <h3>More visibility</h3>
+          <p class="muted">Showcase your restaurant to food lovers.</p>
+        </div>
+        <div class="help-card">
+          <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+          <h3>Easy management</h3>
+          <p class="muted">Manage your restaurant partnership conveniently.</p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2 class="section-title">How it works</h2>
+      <div class="help-cards">
+        <div class="help-card">
+          <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+          <h3>1. Register</h3>
+          <p class="muted">Enter your restaurant information.</p>
+        </div>
+        <div class="help-card">
+          <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+          <h3>2. Verification</h3>
+          <p class="muted">Complete the required verification process.</p>
+        </div>
+        <div class="help-card">
+          <i class="fa-solid fa-store" aria-hidden="true"></i>
+          <h3>3. Get started</h3>
+          <p class="muted">Get ready to showcase your restaurant.</p>
+        </div>
+      </div>
+    </section>
+    <section id="register" class="register panel contact-form">
+      <h2>Register your restaurant</h2>
+      <p class="muted">Fill in your details to get started.</p>
+      <form id="partnerForm">
+        <div class="form-group">
+          <label for="restaurantName">Restaurant name</label>
+          <input type="text" id="restaurantName" placeholder="Enter restaurant name" required>
+        </div>
+        <div class="form-group">
+          <label for="ownerName">Owner name</label>
+          <input type="text" id="ownerName" placeholder="Enter owner name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="Enter email address" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" placeholder="Enter 10-digit phone number" pattern="[0-9]{10}" required>
+        </div>
+        <div class="form-group">
+          <label for="restaurantType">Restaurant type</label>
+          <select id="restaurantType" required>
+            <option value="">Select restaurant type</option>
+            <option>Restaurant</option>
+            <option>Cafe</option>
+            <option>Fast Food</option>
+            <option>Bakery</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="address">Restaurant address</label>
+          <textarea id="address" rows="3" placeholder="Enter complete address" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-block">Submit registration</button>
+        <p id="message" class="message" role="status"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="section-title">Become a delivery partner</h2>
+      <p class="muted">Interested in joining a delivery network? Explore opportunities to work with delivery platforms.</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details class="faq">
+        <summary>How can I register my restaurant?</summary>
+        <p>Fill in the restaurant registration form above.</p>
+      </details>
+      <details class="faq">
+        <summary>Is restaurant registration free?</summary>
+        <p>Our educational demo does not process actual registrations.</p>
+      </details>
+      <details class="faq">
+        <summary>Can cafes register?</summary>
+        <p>Yes, cafes can also use the demo registration form.</p>
+      </details>
+    </section>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/partner.js"></script>
+</body>
+</html>
