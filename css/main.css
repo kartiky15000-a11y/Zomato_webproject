@@ -15,6 +15,32 @@
 .filter-btn { padding: 8px 16px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); }
 .filter-btn.active { background: var(--primary-red); border-color: var(--primary-red); color: #fff; }
 
+/* City dropdown in the header */
+.location { position: relative; padding: 0; min-width: 160px; font-weight: 500; transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s; }
+.location:hover { border-color: var(--primary-red); background: #fff5f6; }
+.location:focus-within { box-shadow: 0 0 0 3px rgba(226, 55, 68, 0.15); }
+.location i { position: absolute; left: 14px; pointer-events: none; }
+.location select { width: 100%; padding: 8px 12px 8px 36px; border-radius: 10px; cursor: pointer; }
+
+/* The open list. Browsers without base-select keep their normal list. */
+@supports (appearance: base-select) {
+  .location select,
+  .location select::picker(select) { appearance: base-select; }
+
+  .location select { min-height: 0; align-items: center; justify-content: space-between; border: 0; background: transparent; }
+
+  .location select::picker-icon { content: ""; width: 7px; height: 7px; margin: 0 2px 4px 8px; border: solid var(--primary-red); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate 0.2s, translate 0.2s; }
+  .location select:open::picker-icon { rotate: 225deg; translate: 0 3px; }
+
+  .location select::picker(select) { min-width: anchor-size(width); margin-top: 8px; padding: 6px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); box-shadow: var(--shadow); }
+
+  .location option { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 0; padding: 9px 12px; border-radius: 8px; outline: 0; cursor: pointer; }
+  .location option:hover,
+  .location option:focus-visible { background: #fff5f6; color: var(--primary-red); }
+  .location option:checked { background: var(--primary-red); color: #fff; font-weight: 600; }
+  .location option::checkmark { order: 1; }
+}
+
 @media (max-width: 600px) {
   .cuisine img { width: 80px; height: 80px; }
 }
