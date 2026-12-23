@@ -1,16 +1,10 @@
-// footer.js: one shared footer for every page.
-//
-// To use it on a new page, add these two lines:
-//   in <head>:         <link rel="stylesheet" href="../css/footer.css">
-//   before </body>:    <script src="../js/footer.js"></script>
-//
-// To change the footer links, edit FOOTER_COLUMNS below.
-// Replace each "#" with the real page, for example "about.html".
-
 const FOOTER_COLUMNS = [
   {
     title: "Company",
-    links: [{ label: "About Us", href: "about.html" }]
+    links: [
+      { label: "Lapeto", href: "../index.html" },
+      { label: "About Us", href: "about.html" }
+    ]
   },
   {
     title: "For Restaurants",
