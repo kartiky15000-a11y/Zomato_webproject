@@ -22,7 +22,7 @@ const CATEGORIES = [
 const PRICING = {
   gstRate: 0.05,
   deliveryFee: 40,
-  coupon: { code: "ZOMATO50", percent: 50, maxDiscount: 100 }
+  coupon: { code: "LAPETO50", percent: 50, maxDiscount: 100 }
 };
 
 const dish = (id, name, price, isVeg, description, photo) => ({

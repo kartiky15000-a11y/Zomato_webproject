@@ -1,16 +1,10 @@
-// footer.js: one shared footer for every page.
-//
-// To use it on a new page, add these two lines:
-//   in <head>:         <link rel="stylesheet" href="../css/footer.css">
-//   before </body>:    <script src="../js/footer.js"></script>
-//
-// To change the footer links, edit FOOTER_COLUMNS below.
-// Replace each "#" with the real page, for example "about.html".
-
 const FOOTER_COLUMNS = [
   {
     title: "Company",
-    links: [{ label: "About Us", href: "about.html" }]
+    links: [
+      { label: "Lapeto", href: "../index.html" },
+      { label: "About Us", href: "about.html" }
+    ]
   },
   {
     title: "For Restaurants",
@@ -47,10 +41,10 @@ function renderFooter() {
   document.body.insertAdjacentHTML("beforeend", `
     <footer class="site-footer">
       <div class="container">
-        <a href="${MAIN_PAGE_URL}" class="footer-logo">zomato clone</a>
+        <a href="${MAIN_PAGE_URL}" class="footer-logo">Lapeto</a>
         <div class="footer-columns">${columns}</div>
         <p class="footer-note">
-          College web project. Not affiliated with Zomato. © ${new Date().getFullYear()} Zomato Clone.
+          College web project. Not affiliated with Zomato. © ${new Date().getFullYear()} Lapeto.
         </p>
       </div>
     </footer>`);
