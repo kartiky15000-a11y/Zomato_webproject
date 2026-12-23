@@ -173,5 +173,77 @@ const RESTAURANTS = [
       dish(803, "Chilli Garlic Noodles", 170, true, "Spicy noodles with garlic and peppers.", "1585032226651-759b368d7246"),
       dish(804, "French Fries", 99, true, "Salted golden fries.", "1573080496219-bb080dd4f877")
     ]
+  },
+  {
+    id: 9,
+    name: "Dosa Darbar",
+    cuisines: ["South Indian"],
+    rating: 4.3,
+    deliveryTime: 26,
+    costForTwo: 300,
+    pureVeg: true,
+    cities: ["Indore", "Bhopal", "Mumbai"],
+    address: "Annapurna Road",
+    image: img("1589301760014-d929f3979dbc", 900),
+    menu: [
+      dish(901, "Mysore Masala Dosa", 140, true, "Crisp dosa with spicy chutney and potato filling.", "1589301760014-d929f3979dbc"),
+      dish(902, "Paneer Dosa", 160, true, "Dosa stuffed with spiced paneer.", "1589301760014-d929f3979dbc"),
+      dish(903, "Onion Uttapam", 120, true, "Thick pancake topped with onion and chillies.", "1589301760014-d929f3979dbc"),
+      dish(904, "Cheese Dosa", 150, true, "Golden dosa loaded with melted cheese.", "1589301760014-d929f3979dbc")
+    ]
+  },
+  {
+    id: 10,
+    name: "Momo Mountain",
+    cuisines: ["Momos", "Chinese"],
+    rating: 4.0,
+    deliveryTime: 24,
+    costForTwo: 280,
+    pureVeg: false,
+    cities: ["Indore", "Delhi"],
+    address: "LIG Colony",
+    image: img("1534422298391-e4f8c172dddb", 900),
+    menu: [
+      dish(1001, "Veg Fried Momos", 130, true, "Crispy fried momos with red chutney.", "1534422298391-e4f8c172dddb"),
+      dish(1002, "Chicken Steamed Momos", 150, false, "Soft dumplings filled with minced chicken.", "1534422298391-e4f8c172dddb"),
+      dish(1003, "Veg Schezwan Noodles", 170, true, "Noodles tossed in spicy schezwan sauce.", "1585032226651-759b368d7246"),
+      dish(1004, "Egg Fried Rice", 160, false, "Wok-fried rice with egg and vegetables.", "1603133872878-684f208fb84b")
+    ]
+  },
+  {
+    id: 11,
+    name: "Sweet Cravings",
+    cuisines: ["Desserts", "Bakery"],
+    rating: 4.7,
+    deliveryTime: 20,
+    costForTwo: 320,
+    pureVeg: true,
+    cities: ["Indore", "Mumbai", "Delhi"],
+    address: "Saket",
+    image: img("1578985545062-69928b1d9587", 900),
+    menu: [
+      dish(1101, "Chocolate Truffle Cake", 450, true, "Half kg cake with dark chocolate frosting.", "1578985545062-69928b1d9587"),
+      dish(1102, "Chocolate Pastry", 90, true, "Soft sponge layered with chocolate cream.", "1578985545062-69928b1d9587"),
+      dish(1103, "Choco Lava Cake", 110, true, "Warm cake with a gooey chocolate centre.", "1578985545062-69928b1d9587"),
+      dish(1104, "Brownie", 100, true, "Fudgy chocolate brownie.", "1578985545062-69928b1d9587")
+    ]
+  },
+  {
+    id: 12,
+    name: "Punjabi Dhaba",
+    cuisines: ["North Indian", "Mughlai"],
+    rating: 4.2,
+    deliveryTime: 38,
+    costForTwo: 550,
+    pureVeg: false,
+    cities: ["Indore", "Bhopal", "Delhi"],
+    address: "Ring Road",
+    image: img("1603894584373-5ac82b2ae398", 900),
+    menu: [
+      dish(1201, "Dhaba Butter Chicken", 310, false, "Tandoori chicken in a rich buttery gravy.", "1603894584373-5ac82b2ae398"),
+      dish(1202, "Kadhai Paneer", 230, true, "Paneer and capsicum in a spiced tomato masala.", "1585937421612-70a008356fbe"),
+      dish(1203, "Paneer Tikka", 230, true, "Char-grilled paneer with onion.", "1567188040759-fb8a883dc6d8"),
+      dish(1204, "Garlic Naan", 70, true, "Soft naan brushed with garlic butter.", "1565557623262-b51c2513a641")
+    ]
   }
 ];
