@@ -10,11 +10,11 @@
 const FOOTER_COLUMNS = [
   {
     title: "Company",
-    links: [{ label: "About Us", href: "#" }]
+    links: [{ label: "About Us", href: "about.html" }]
   },
   {
     title: "For Restaurants",
-    links: [{ label: "Partner With Us", href: "#" }]
+    links: [{ label: "Partner With Us", href: "partner.html" }]
   },
   {
     title: "Support",

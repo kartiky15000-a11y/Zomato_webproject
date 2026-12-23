@@ -1,158 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Zomato</title>
-    <link rel="stylesheet" href="about.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Zomato Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/legal.css">
+  <link rel="stylesheet" href="../css/about.css">
+  <link rel="stylesheet" href="../css/footer.css">
 </head>
+<body data-page="about">
 
-<body>
-
-<header class="navbar">
-    <h1 class="logo">zomato</h1>
-
-    <nav>
-        
-
-        <a href="index.html">Home</a>
-        <a href="about.html" class="active">About Us</a>
-        <a href="partner.html">Partner With Us</a>
-    </nav>
-</header>
-
-<section class="hero">
-    <div>
-        <h2>Good Food. Good Life.</h2>
-        <p>Discover the story behind your favourite food platform.</p>
-        <a href="#story" class="btn">Explore More</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="main.html" class="logo">zomato clone</a>
+      <nav class="nav-links">
+        <a href="main.html">Home</a>
+        <a href="orders.html">Orders</a>
+        <a href="cart.html" class="cart-link" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="badge" id="cart-count">0</span>
+        </a>
+      </nav>
     </div>
-</section>
+  </header>
 
-<section class="story" id="story">
-    <div class="story-image">
-        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
-             alt="Restaurant dining">
+  <main class="container">
+    <div class="legal-hero">
+      <h1>About Us</h1>
+      <p class="muted">Good food, good life. Discover the story behind your favourite food platform.</p>
+      <p class="demo-note"><strong>Demo content.</strong> This is a college web project and is not affiliated with Zomato.</p>
     </div>
-
-    <div class="story-text">
-        <h2>Who We Are</h2>
-        <p>
-            We are a food discovery and delivery platform
-            connecting customers with restaurants.
-        </p>
-        <p>
-            Our aim is to make discovering food easier,
-            faster and more enjoyable. From discovering
-            restaurants to enjoying your favourite meals,
-            we bring food lovers closer to great experiences.
-        </p>
-    </div>
-</section>
-
-<section class="mission">
-    <h2>Our Mission & Vision</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Our Mission</h3>
-            <p>
-                To create convenient food experiences
-                by connecting customers with restaurants.
-            </p>
+    <section class="story">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Restaurant dining">
+      <div>
+        <h2 class="section-title">Who we are</h2>
+        <p>We are a food discovery and delivery platform connecting customers with restaurants.</p>
+        <p>Our aim is to make discovering food easier, faster and more enjoyable. From discovering restaurants to enjoying your favourite meals, we bring food lovers closer to great experiences.</p>
+      </div>
+    </section>
+    <section>
+      <h2 class="section-title">Our mission and vision</h2>
+      <div class="help-cards">
+        <div class="help-card">
+          <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
+          <h3>Our mission</h3>
+          <p class="muted">To create convenient food experiences by connecting customers with restaurants.</p>
         </div>
-
-        <div class="card">
-            <h3>Our Vision</h3>
-            <p>
-                To build a platform where discovering
-                and enjoying food becomes effortless.
-            </p>
+        <div class="help-card">
+          <i class="fa-solid fa-eye" aria-hidden="true"></i>
+          <h3>Our vision</h3>
+          <p class="muted">To build a platform where discovering and enjoying food becomes effortless.</p>
         </div>
-    </div>
-</section>
-
-<section class="services">
-    <h2>What We Offer</h2>
-
-    <div class="cards">
-        <div class="service-card">
-            <span>🍕</span>
-            <h3>Food Delivery</h3>
-            <p>Order your favourite food conveniently.</p>
+      </div>
+    </section>
+    <section>
+      <h2 class="section-title">What we offer</h2>
+      <div class="help-cards">
+        <div class="help-card">
+          <i class="fa-solid fa-motorcycle" aria-hidden="true"></i>
+          <h3>Food delivery</h3>
+          <p class="muted">Order your favourite food conveniently.</p>
         </div>
-
-        <div class="service-card">
-            <span>🍽️</span>
-            <h3>Dining</h3>
-            <p>Discover restaurants and dining experiences.</p>
+        <div class="help-card">
+          <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+          <h3>Dining</h3>
+          <p class="muted">Discover restaurants and dining experiences.</p>
         </div>
-
-        <div class="service-card">
-            <span>❤️</span>
-            <h3>Food Discovery</h3>
-            <p>Explore new cuisines and local favourites.</p>
+        <div class="help-card">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i>
+          <h3>Food discovery</h3>
+          <p class="muted">Explore new cuisines and local favourites.</p>
         </div>
-    </div>
-</section>
-
-<section class="why">
-    <h2>Why Choose Us?</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Convenience</h3>
-            <p>A simple and convenient food experience.</p>
+      </div>
+    </section>
+    <section>
+      <h2 class="section-title">Why choose us?</h2>
+      <div class="help-cards">
+        <div class="help-card">
+          <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+          <h3>Convenience</h3>
+          <p class="muted">A simple and convenient food experience.</p>
         </div>
-
-        <div class="card">
-            <h3>Variety</h3>
-            <p>Explore different cuisines and restaurants.</p>
+        <div class="help-card">
+          <i class="fa-solid fa-bowl-food" aria-hidden="true"></i>
+          <h3>Variety</h3>
+          <p class="muted">Explore different cuisines and restaurants.</p>
         </div>
-
-        <div class="card">
-            <h3>Accessibility</h3>
-            <p>Discover food options that suit your preferences.</p>
+        <div class="help-card">
+          <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+          <h3>Accessibility</h3>
+          <p class="muted">Discover food options that suit your preferences.</p>
         </div>
-    </div>
-</section>
-
-<section class="journey">
-    <h2>Our Journey</h2>
-
-    <div class="stats">
-        <div>
-            <h3>2008</h3>
-            <p>Founded as Foodiebay</p>
+      </div>
+    </section>
+    <section>
+      <h2 class="section-title">Our journey</h2>
+      <div class="help-cards">
+        <div class="help-card">
+          <i class="fa-solid fa-flag" aria-hidden="true"></i>
+          <h3>2008</h3>
+          <p class="muted">Founded as Foodiebay</p>
         </div>
-
-        <div>
-            <h3>2010</h3>
-            <p>Renamed Zomato</p>
+        <div class="help-card">
+          <i class="fa-solid fa-pen" aria-hidden="true"></i>
+          <h3>2010</h3>
+          <p class="muted">Renamed Zomato</p>
         </div>
-
-        <div>
-            <h3>Global</h3>
-            <p>Expanding Food Experiences</p>
+        <div class="help-card">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          <h3>Global</h3>
+          <p class="muted">Expanding food experiences</p>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
+  </main>
 
-<footer>
-    <h2>zomato</h2>
-    <p>Discover great food. Create great memories.</p>
-
-    <div>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="partner.html">Partner With Us</a>
-    </div>
-
-    <p class="copyright">
-        © 2026 Zomato Clone. Educational Project.
-    </p>
-</footer>
-
-<script src="about.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/footer.js"></script>
 </body>
 </html>
