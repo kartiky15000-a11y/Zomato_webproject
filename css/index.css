@@ -5,7 +5,7 @@ body[data-page="landing"] .site-footer { margin-top: 0; }
 .btn-lg { padding: 14px 30px; font-size: 1.1rem; }
 
 /* Hero */
-.landing-hero { min-height: 92vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 48px 16px 90px; position: relative; text-align: center; color: #fff; background: linear-gradient(rgba(30, 5, 10, 0.55), rgba(30, 5, 10, 0.65)), url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1800&q=70") center / cover, var(--dark-red); }
+.landing-hero { min-height: 92vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 48px 16px 90px; position: relative; text-align: center; color: #fff; background: linear-gradient(rgba(30, 5, 10, 0.55), rgba(30, 5, 10, 0.65)), url("../assets/images/pizza.jpg") center / cover, var(--dark-red); }
 .wordmark { font-size: clamp(2.2rem, 6vw, 3.2rem); font-weight: 800; font-style: italic; }
 .landing-hero h1 { font-size: clamp(1.8rem, 5vw, 3.2rem); font-weight: 700; line-height: 1.2; }
 .hero-sub { max-width: 460px; }
